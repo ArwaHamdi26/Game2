@@ -1,0 +1,202 @@
+body {
+    background-color: #f6e8fe;
+    margin: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    border: 1px solid #928f8f;
+}
+
+.top {
+    background-color: #951ee4;
+    color: white;
+    padding: 15px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.brand {
+    display: flex;
+    justify-content: start;
+    margin-bottom: 20px;
+}
+
+.icon {
+    background-color: gold;
+    color: black;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    rotate: -5deg;
+}
+
+.titles {
+    padding-left: 10px;
+}
+
+.heading {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 13px;
+    margin: 0;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+}
+
+.badge {
+    background-color: #aa78f1;
+    padding: 4px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.clock {
+    background-color: rgb(229, 37, 37);
+}
+
+.body {
+    padding: 15px;
+}
+
+.prompt {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.step {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.track {
+    background-color: #ebe4e4;
+    height: 6px;
+    width: 100%;
+    margin-bottom: 15px;
+
+    overflow: hidden;
+
+}
+
+.fill {
+    background: linear-gradient(to right, rgb(68, 180, 16), rgb(59, 117, 184));
+    height: 6px;
+    width: 10%;
+    border-radius: 20px;
+}
+
+.option {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+input[type="radio"] {
+    margin: 0;
+}
+
+
+.picked {
+    background-color: #fbe6ff;
+    border: 2px solid #b4beee;
+}
+
+.picked input[type="radio"] {
+    accent-color: #9e34db;
+}
+
+.right {
+    background-color: #e6ffed;
+    border: 2px solid green;
+}
+
+.right input[type="radio"] {
+    accent-color: #34db82;
+}
+
+.bad {
+    background-color: #e6ffed;
+    border: 2px solid green;
+}
+
+.bad input[type="radio"] {
+    accent-color: #db3934;
+}
+
+.tag {
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.c1 {
+    background-color: dodgerblue;
+}
+
+.c2 {
+    background-color: green;
+}
+
+.c3 {
+    background-color: rgb(247, 174, 38);
+    color: black;
+}
+
+.c4 {
+    background-color: rgb(255, 98, 0);
+}
+
+
+.note {
+    color: rgb(196, 8, 8);
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.next {
+    background-color: white;
+    color: #9225d1;
+    border: 1px solid #cccccc;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.submit {
+    background-color: #e5b5f8;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    float: right;
+}
+
+@media (max-width: 550px) {
+    .card {
+        width: 100%;
+    }
+}
